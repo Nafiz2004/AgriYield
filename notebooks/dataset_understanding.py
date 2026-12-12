@@ -45,7 +45,3 @@ print(missing_summary)
 ## 0 VALUE ANALYSIS
 for col in dataset.columns:
     print(f"{col} -> {(dataset[col] == 0).sum()}")
-
-## COLUMN MANIPULATION
-calc_yield = dataset["Production"] / dataset["Area"]
-print(calc_yield)
