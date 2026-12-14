@@ -67,8 +67,8 @@ def model_training():
     MODELS_DIR.mkdir(parents = True, exist_ok = True)
     joblib.dump(best_model, MODELS_DIR/ "best_model.joblib")
 
-    return score_sheet
+    print(score_sheet)
 
 
 if __name__ == "__main__":
-    print(model_training())
+    model_training()
