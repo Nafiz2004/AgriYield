@@ -14,6 +14,5 @@ py-modules = [
     "data_prediction",
     "data_preprocessing",
     "dataset_training",
-    "feature_engineering",
     "model_evaluation"
 ]
