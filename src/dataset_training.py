@@ -23,7 +23,7 @@ model_pipelines = {
     ]),
     "SVR": Pipeline([
         ("prep", preprocessing_pipeline()),
-        ("reg", SVR(C=10.0)),
+        ("reg", SVR(kernel = "rbf", C=100)),
     ]),
     "RandomForest": Pipeline([
         ("prep", preprocessing_pipeline()),

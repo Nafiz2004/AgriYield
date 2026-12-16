@@ -10,6 +10,14 @@ Agriculture in Bangladesh depends heavily on regional weather patterns and seaso
 - **Model Selection & Accuracy:** Evaluated 5 different regression algorithms (`Ridge`, `Polynomial Regression`, `SVR`, `Decision Tree`, and `Random Forest`) and trained the final production model using **Random Forest Regressor** based on test performance.
 - **Simple Streamlit Web App:** Lets users upload a `.csv` or `.xlsx` dataset, generate crop production predictions in one click, explore basic crop and area visualizations, and download the predicted results as a CSV file.
 
+## Model Results
+Model R2 Scores:
+- Random Forest: 0.9072 (90.72%)
+- Decision Tree: 0.8706 (87.06%)
+- Polynomial Regression: 0.7116 (71.16%)
+- Linear Regression: 0.5524 (55.24%)
+- SVR: -0.0394 (-3.94%)
+
 ## Project Structure
 ```
 AgriYield/
