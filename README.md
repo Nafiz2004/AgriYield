@@ -16,7 +16,7 @@ Model R2 Scores:
 - Decision Tree: 0.8706 (87.06%)
 - Polynomial Regression: 0.7116 (71.16%)
 - Linear Regression: 0.5524 (55.24%)
-- SVR: -0.0394 (-3.94%)
+- SVR: -0.002 (-0.2%)
 
 ## Project Structure
 ```
